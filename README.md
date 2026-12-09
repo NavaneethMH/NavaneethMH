@@ -147,14 +147,6 @@ connection_status: accepting_collaborations</code></pre>
 
 ## Featured Work
 
-<div align="center">
-
-<a href="https://github.com/NavaneethMH/LangChainProject"><img src="https://github-readme-stats.vercel.app/api/pin/?username=NavaneethMH&repo=LangChainProject&theme=tokyonight&hide_border=true" alt="LangChainProject repository card"></a>
-<a href="https://github.com/NavaneethMH/osdev"><img src="https://github-readme-stats.vercel.app/api/pin/?username=NavaneethMH&repo=osdev&theme=tokyonight&hide_border=true" alt="osdev repository card"></a>
-<a href="https://github.com/NavaneethMH/RANEEV"><img src="https://github-readme-stats.vercel.app/api/pin/?username=NavaneethMH&repo=RANEEV&theme=tokyonight&hide_border=true" alt="RANEEV repository card"></a>
-
-</div>
-
 | Project | What it demonstrates |
 |---|---|
 | [**LangChainProject**](https://github.com/NavaneethMH/LangChainProject) | A local AI calculator agent demonstrating tool calling with LangChain, LangGraph, Ollama, and Qwen 2.5. |
@@ -166,20 +158,7 @@ connection_status: accepting_collaborations</code></pre>
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=NavaneethMH&show_icons=true&include_all_commits=true&count_private=true&rank_icon=github&theme=tokyonight&hide_border=true" height="175" alt="GitHub statistics">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NavaneethMH&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" height="175" alt="Most-used languages">
-
-<br>
-
 <img src="https://streak-stats.demolab.com?user=NavaneethMH&theme=tokyonight&hide_border=true&border_radius=8" width="700" alt="GitHub contribution streak">
-
-</div>
-
-## Contribution Graph
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=NavaneethMH&bg_color=0d1117&color=38bdf8&line=22c55e&point=facc15&area=true&hide_border=true" width="100%" alt="GitHub contribution activity graph">
 
 </div>
 

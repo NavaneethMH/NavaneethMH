@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0ea5e9,100:22c55e&height=230&section=header&text=Navaneeth%20M%20H&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Cybersecurity%20%7C%20Secure%20Software%20%7C%20Systems%20%7C%20AI&descAlignY=58&descSize=18" alt="Navaneeth M H profile header">
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2800&pause=700&color=38BDF8&center=true&vCenter=true&width=780&lines=Cybersecurity+enthusiast+and+security-minded+developer;Building+practical+projects+to+learn+by+doing;Exploring+ethical+hacking%2C+cloud+security%2C+and+web+security;Turning+curiosity+into+reliable+software" alt="Typing animation"></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2800&pause=700&color=38BDF8&center=true&vCenter=true&width=780&lines=Hi+there%2C+I%27m+Navaneeth+%F0%9F%91%8B;CSE+student+%40+KSIT%2C+Bangalore;Learning+Python%2C+C+and+web+security;Building+small+projects%2C+one+at+a+time;Keep+learning.+Keep+building." alt="Typing animation"></a>
 
 <p>
   <a href="https://github.com/NavaneethMH"><img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
@@ -179,7 +179,7 @@ If you are interested in cybersecurity, secure software, AI systems, low-level p
 
 > Keep learning. Keep building. Keep improving security.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:22c55e,50:0ea5e9,100:0f172a&height=130&section=footer" alt="Profile footer">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:22c55e,50:0ea5e9,100:0f172a&height=130&section=footer&text=Thanks%20for%20visiting!&fontSize=22&fontColor=ffffff&fontAlignY=70&animation=twinkling" alt="Profile footer">
 
 </div>
 

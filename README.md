@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0ea5e9,100:22c55e&height=230&section=header&text=Navaneeth%20M%20H&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Cybersecurity%20%7C%20Secure%20Software%20%7C%20Systems%20%7C%20AI&descAlignY=58&descSize=18" alt="Navaneeth M H profile header">
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2800&pause=700&color=38BDF8&center=true&vCenter=true&width=780&lines=Cybersecurity+enthusiast+and+security-minded+developer;Building+practical+projects+to+learn+by+doing;Exploring+ethical+hacking%2C+cloud+security%2C+and+web+security;Turning+curiosity+into+reliable+software" alt="Typing animation"></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2800&pause=700&color=38BDF8&center=true&vCenter=true&width=780&lines=Hi+there%2C+I%27m+Navaneeth+%F0%9F%91%8B;CSE+student+%40+KSIT%2C+Bangalore;Learning+Python%2C+C+and+web+security;Building+small+projects%2C+one+at+a+time;Keep+learning.+Keep+building." alt="Typing animation"></a>
 
 <p>
   <a href="https://github.com/NavaneethMH"><img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
@@ -15,7 +15,7 @@
 
 ## `$ whoami`
 
-I am **Navaneeth M H**, a Computer Science and Engineering student at **KSIT, Bangalore**, focused on cybersecurity, ethical hacking, cloud security, and secure software development. I learn by building practical systems across Python, web technologies, AI agents, APIs, Linux, and low-level programming.
+I am **Navaneeth M H**, a Computer Science and Engineering student at **KSIT, Bangalore**, focused on cybersecurity, ethical hacking, cloud security, and secure software development. I am strongest in **Python** and I learn by building small, practical projects, one step at a time.
 
 My long-term goal is to become a security-minded engineer who can design, build, and evaluate reliable software. I am always interested in learning from experienced engineers, collaborating on open-source projects, and exploring the intersection of **cybersecurity, cloud infrastructure, artificial intelligence, and developer tooling**.
 
@@ -56,12 +56,13 @@ Status:   Learning by building practical projects</code></pre>
 
 <pre><code>navaneeth@github:~$ skills
 
-[ programming ] Python  JavaScript  TypeScript  C  C++  PHP
-[ web         ] React  FastAPI  REST APIs  HTML  CSS
-[ ai          ] LangChain  LangGraph  Ollama  Google Gemini
-[ systems     ] Linux  Assembly  QEMU  OS fundamentals
-[ security    ] OWASP  Web security  Networking  Cloud security
-[ workflow    ] Git  GitHub  Docker  PostgreSQL  BigQuery</code></pre>
+[ comfortable ] Python  C  HTML  CSS  Git  GitHub  Linux basics
+
+[ learning    ] JavaScript  SQL  Data Structures  Networking
+[ learning    ] Web security  OWASP Top 10  Linux command line
+[ learning    ] AI agents with LangChain and Ollama
+
+status: beginner -&gt; building one project at a time</code></pre>
 </details>
 
 <details>
@@ -120,10 +121,10 @@ connection_status: accepting_collaborations</code></pre>
 
 ### Engineering
 
-- Python development and agentic AI
-- Systems programming and OS fundamentals
-- React, FastAPI, TypeScript, and REST APIs
-- Practical projects built through experimentation
+- Getting stronger at Python through small projects
+- Data structures and C (university coursework)
+- Web basics: HTML, CSS, then JavaScript
+- Experimenting with AI agents using LangChain
 
 </td>
 </tr>
@@ -133,17 +134,20 @@ connection_status: accepting_collaborations</code></pre>
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,js,ts,c,cpp,php,html,css,react,fastapi,linux,docker,postgres,mysql,gcp,git,github&perline=9" alt="Technical skills">
+<img src="https://skillicons.dev/icons?i=python,c,html,css,git,github,linux&perline=7" alt="Technical skills">
 
 </div>
 
-| Area | Technologies and Tools |
-|---|---|
-| **Languages** | Python, JavaScript, TypeScript, C, C++, C#, PHP, HTML, CSS, Assembly |
-| **AI and Development** | LangChain, LangGraph, Ollama, Google Gemini, React, FastAPI |
-| **Data and Platforms** | PostgreSQL, MySQL, Google BigQuery, Docker, Google Cloud |
-| **Security and Systems** | Kali Linux, OWASP principles, Linux, QEMU, networking fundamentals |
-| **Workflow** | Git, GitHub, REST APIs, experimentation-driven learning |
+**Comfortable with:** Python, C, HTML, CSS, Git, GitHub, Linux basics
+
+## Currently Learning
+
+- **JavaScript**: to make web pages interactive
+- **SQL**: storing and querying data
+- **Data Structures and Algorithms**: arrays, linked lists, stacks, queues, trees
+- **Networking basics**: how the internet, TCP/IP and HTTP work
+- **Web security**: the OWASP Top 10 and how common attacks work
+- **Linux command line**: files, permissions, processes, shell scripting
 
 ## Featured Work
 
@@ -162,6 +166,17 @@ connection_status: accepting_collaborations</code></pre>
 
 </div>
 
+## Contribution Snake
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NavaneethMH/NavaneethMH/output/github-snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/NavaneethMH/NavaneethMH/output/github-snake.svg" alt="Snake eating my contribution graph">
+</picture>
+
+</div>
+
 ## Let's Connect
 
 If you are interested in cybersecurity, secure software, AI systems, low-level programming, or open source, I would be glad to connect and learn together.
@@ -175,7 +190,7 @@ If you are interested in cybersecurity, secure software, AI systems, low-level p
 
 > Keep learning. Keep building. Keep improving security.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:22c55e,50:0ea5e9,100:0f172a&height=130&section=footer" alt="Profile footer">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:22c55e,50:0ea5e9,100:0f172a&height=130&section=footer&text=Thanks%20for%20visiting!&fontSize=22&fontColor=ffffff&fontAlignY=70&animation=twinkling" alt="Profile footer">
 
 </div>
 

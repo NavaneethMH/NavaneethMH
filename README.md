@@ -15,7 +15,7 @@
 
 ## `$ whoami`
 
-I am **Navaneeth M H**, a Computer Science and Engineering student at **KSIT, Bangalore**, focused on cybersecurity, ethical hacking, cloud security, and secure software development. I learn by building practical systems across Python, web technologies, AI agents, APIs, Linux, and low-level programming.
+I am **Navaneeth M H**, a Computer Science and Engineering student at **KSIT, Bangalore**, focused on cybersecurity, ethical hacking, cloud security, and secure software development. I am strongest in **Python** and I learn by building small, practical projects, one step at a time.
 
 My long-term goal is to become a security-minded engineer who can design, build, and evaluate reliable software. I am always interested in learning from experienced engineers, collaborating on open-source projects, and exploring the intersection of **cybersecurity, cloud infrastructure, artificial intelligence, and developer tooling**.
 
@@ -56,12 +56,13 @@ Status:   Learning by building practical projects</code></pre>
 
 <pre><code>navaneeth@github:~$ skills
 
-[ programming ] Python  JavaScript  TypeScript  C  C++  PHP
-[ web         ] React  FastAPI  REST APIs  HTML  CSS
-[ ai          ] LangChain  LangGraph  Ollama  Google Gemini
-[ systems     ] Linux  Assembly  QEMU  OS fundamentals
-[ security    ] OWASP  Web security  Networking  Cloud security
-[ workflow    ] Git  GitHub  Docker  PostgreSQL  BigQuery</code></pre>
+[ comfortable ] Python  C  HTML  CSS  Git  GitHub  Linux basics
+
+[ learning    ] JavaScript  SQL  Data Structures  Networking
+[ learning    ] Web security  OWASP Top 10  Linux command line
+[ learning    ] AI agents with LangChain and Ollama
+
+status: beginner -&gt; building one project at a time</code></pre>
 </details>
 
 <details>
@@ -120,10 +121,10 @@ connection_status: accepting_collaborations</code></pre>
 
 ### Engineering
 
-- Python development and agentic AI
-- Systems programming and OS fundamentals
-- React, FastAPI, TypeScript, and REST APIs
-- Practical projects built through experimentation
+- Getting stronger at Python through small projects
+- Data structures and C (university coursework)
+- Web basics: HTML, CSS, then JavaScript
+- Experimenting with AI agents using LangChain
 
 </td>
 </tr>
@@ -133,17 +134,20 @@ connection_status: accepting_collaborations</code></pre>
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,js,ts,c,cpp,php,html,css,react,fastapi,linux,docker,postgres,mysql,gcp,git,github&perline=9" alt="Technical skills">
+<img src="https://skillicons.dev/icons?i=python,c,html,css,git,github,linux&perline=7" alt="Technical skills">
 
 </div>
 
-| Area | Technologies and Tools |
-|---|---|
-| **Languages** | Python, JavaScript, TypeScript, C, C++, C#, PHP, HTML, CSS, Assembly |
-| **AI and Development** | LangChain, LangGraph, Ollama, Google Gemini, React, FastAPI |
-| **Data and Platforms** | PostgreSQL, MySQL, Google BigQuery, Docker, Google Cloud |
-| **Security and Systems** | Kali Linux, OWASP principles, Linux, QEMU, networking fundamentals |
-| **Workflow** | Git, GitHub, REST APIs, experimentation-driven learning |
+**Comfortable with:** Python, C, HTML, CSS, Git, GitHub, Linux basics
+
+## Currently Learning
+
+- **JavaScript**: to make web pages interactive
+- **SQL**: storing and querying data
+- **Data Structures and Algorithms**: arrays, linked lists, stacks, queues, trees
+- **Networking basics**: how the internet, TCP/IP and HTTP work
+- **Web security**: the OWASP Top 10 and how common attacks work
+- **Linux command line**: files, permissions, processes, shell scripting
 
 ## Featured Work
 

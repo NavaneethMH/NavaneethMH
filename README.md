@@ -6,7 +6,7 @@
 
 <p>
   <a href="https://github.com/NavaneethMH"><img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=00FF41" alt="GitHub"></a>
-  <a href="https://www.linkedin.com/in/navaneeth-m-h-4472222b3"><img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&labelColor=000000&color=00FF41" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/navaneeth-m-h-4472222b3"><img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=00FF41" alt="LinkedIn"></a>
   <a href="mailto:navaneethmh211@gmail.com"><img src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=00FF41" alt="Email"></a>
   <img src="https://komarev.com/ghpvc/?username=NavaneethMH&label=PROFILE%20VIEWS&color=00c832&style=for-the-badge" alt="Profile views">
 </p>

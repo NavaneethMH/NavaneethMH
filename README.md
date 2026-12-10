@@ -1,14 +1,14 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:001a00,100:003b00&height=200&section=header&text=Navaneeth%20M%20H&fontSize=54&fontColor=00FF41&animation=twinkling&fontAlignY=42&desc=root@ksit:~%24%20learning%20Python%20%2B%20security&descAlignY=70&descSize=18&descColor=00FF41" alt="Navaneeth M H profile header">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0ea5e9,100:22c55e&height=230&section=header&text=Navaneeth%20M%20H&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Cybersecurity%20%7C%20Secure%20Software%20%7C%20Systems%20%7C%20AI&descAlignY=58&descSize=18" alt="Navaneeth M H profile header">
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2500&pause=800&color=00FF41&center=true&vCenter=true&width=780&lines=%3E+initializing+profile...;%3E+whoami%3A+CSE+student+%40+KSIT%2C+Bangalore;%3E+learning%3A+Python%2C+C+and+web+security;%3E+building+small+projects%2C+one+at+a+time;%3E+status%3A+keep_learning%3Dtrue" alt="Typing animation"></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2800&pause=700&color=38BDF8&center=true&vCenter=true&width=780&lines=Cybersecurity+enthusiast+and+security-minded+developer;Building+practical+projects+to+learn+by+doing;Exploring+ethical+hacking%2C+cloud+security%2C+and+web+security;Turning+curiosity+into+reliable+software" alt="Typing animation"></a>
 
 <p>
-  <a href="https://github.com/NavaneethMH"><img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=00FF41" alt="GitHub"></a>
-  <a href="https://www.linkedin.com/in/navaneeth-m-h-4472222b3"><img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&labelColor=000000&color=00FF41" alt="LinkedIn"></a>
-  <a href="mailto:navaneethmh211@gmail.com"><img src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=00FF41" alt="Email"></a>
-  <img src="https://komarev.com/ghpvc/?username=NavaneethMH&label=PROFILE%20VIEWS&color=00c832&style=for-the-badge" alt="Profile views">
+  <a href="https://github.com/NavaneethMH"><img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+  <a href="https://www.linkedin.com/in/navaneeth-m-h-4472222b3"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:navaneethmh211@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <img src="https://komarev.com/ghpvc/?username=NavaneethMH&label=PROFILE%20VIEWS&color=0ea5e9&style=for-the-badge" alt="Profile views">
 </p>
 
 </div>
@@ -134,7 +134,7 @@ connection_status: accepting_collaborations</code></pre>
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,c,html,css,git,github,linux&perline=7&theme=dark" alt="Technical skills">
+<img src="https://skillicons.dev/icons?i=python,c,html,css,git,github,linux&perline=7" alt="Technical skills">
 
 </div>
 
@@ -162,7 +162,7 @@ connection_status: accepting_collaborations</code></pre>
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=NavaneethMH&hide_border=true&border_radius=8&background=000000&ring=00FF41&fire=00FF41&currStreakNum=00FF41&currStreakLabel=00FF41&sideNums=FFFFFF&sideLabels=00FF41&dates=8B949E&stroke=003B00" width="700" alt="GitHub contribution streak">
+<img src="https://streak-stats.demolab.com?user=NavaneethMH&theme=tokyonight&hide_border=true&border_radius=8" width="700" alt="GitHub contribution streak">
 
 </div>
 
@@ -172,14 +172,14 @@ If you are interested in cybersecurity, secure software, AI systems, low-level p
 
 <div align="center">
 
-<a href="https://github.com/NavaneethMH?tab=repositories"><img src="https://img.shields.io/badge/Explore%20my%20repositories-000000?style=for-the-badge&logo=github&logoColor=00FF41" alt="Explore repositories"></a>
-<a href="mailto:navaneethmh211@gmail.com"><img src="https://img.shields.io/badge/Let's%20build%20something-003B00?style=for-the-badge&logo=rocket&logoColor=00FF41" alt="Contact me"></a>
+<a href="https://github.com/NavaneethMH?tab=repositories"><img src="https://img.shields.io/badge/Explore%20my%20repositories-0ea5e9?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories"></a>
+<a href="mailto:navaneethmh211@gmail.com"><img src="https://img.shields.io/badge/Let's%20build%20something-22c55e?style=for-the-badge&logo=rocket&logoColor=white" alt="Contact me"></a>
 
 <br><br>
 
 > Keep learning. Keep building. Keep improving security.
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:003b00,50:001a00,100:000000&height=80&section=footer&text=%3E%20connection%20closed_&fontSize=20&fontColor=00FF41&fontAlignY=50&animation=twinkling" alt="Profile footer">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:22c55e,50:0ea5e9,100:0f172a&height=130&section=footer" alt="Profile footer">
 
 </div>
 
